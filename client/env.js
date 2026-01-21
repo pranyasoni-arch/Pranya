@@ -4,5 +4,5 @@
 window.ENV = {
     // Replace this with your actual Railway backend URL
 
-     BACKEND_URL: 'pranya-production.up.railway.app'
+     BACKEND_URL: 'https://pranya-production.up.railway.app'
 };
